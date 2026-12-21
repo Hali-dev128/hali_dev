@@ -110,7 +110,14 @@
     <!-- Featured -->
     <div id="panel-featured" class="projects-panel active grid-2">
       <article class="card spotlight">
-        <img src={Hali_laundry} alt="Hali laundry screenshot" style="object-fit:cover; border-radius:12px; margin-bottom:20px; border:1px solid rgba(255,255,255,0.08);" />
+        <div class="preview-frame">
+          <img
+            src={Hali_laundry} 
+            alt="Hali laundry screenshot" 
+            decoding="async"
+            loading="eager"
+          />
+        </div>
         <h3>Hali Laundry</h3>
         <div class="case-spec">
           <span><b>Problem:</b> Local laundry operations needed a fast, resilient order UI that works smoothly on flaky internet.</span>
@@ -126,7 +133,12 @@
       </article>
 
       <article class="card spotlight">
-        <img src={Bingham_clinic} alt="Bingham eClinic screenshot" style="object-fit:cover; border-radius:12px; margin-bottom:20px; border:1px solid rgba(255,255,255,0.08);" />
+        <div class="preview-frame">
+          <img src={Bingham_clinic} alt="Bingham eClinic screenshot"
+            decoding="async"
+            loading="eager"
+          />
+        </div>
         <h3>Bingham eClinic</h3>
         <div class="case-spec">
           <span><b>Problem:</b> Paper-heavy clinic intake slows down file retrieval between triage and consultation.</span>
@@ -144,7 +156,12 @@
     <!-- Archive -->
      <div id="panel-archive" class="projects-panel grid-3">
       <article class="card spotlight">
-        <img src={Expense_tracker} alt="Expense tracker screenshot" style="object-fit:cover; border-radius:12px; margin-bottom:20px; border:1px solid rgba(255,255,255,0.08);" />
+        <div class="preview-frame">
+          <img src={Expense_tracker} alt="Expense tracker screenshot"
+            decoding="async"
+            loading="eager"
+          />
+        </div>
         <h3>Expense tracker</h3>
         <div class="case-spec">
           <span>Personal expense tracker allowing users to log and categorize expenses with monthly spending summaries.</span>
@@ -158,7 +175,12 @@
       </article>
 
       <article class="card spotlight">
-        <img src={Snack_to_the_past} alt="Snack to the Past screenshot" style="object-fit:cover; border-radius:12px; margin-bottom:20px; border:1px solid rgba(255,255,255,0.08);" />
+        <div class="preview-frame">
+          <img src={Snack_to_the_past} alt="Snack to the Past screenshot"
+            decoding="async"
+            loading="eager"
+          />
+        </div>
         <h3>Snack to the Past</h3>
         <div class="case-spec">
           <span>Food history blog exploring how traditional snacks evolved into modern favorites.</span>
@@ -172,7 +194,12 @@
       </article>
 
       <article class="card spotlight">
-        <img src={Bingmart} alt="BingMart screenshot" style="object-fit:cover; border-radius:12px; margin-bottom:20px; border:1px solid rgba(255,255,255,0.08);" />
+        <div class="preview-frame">
+          <img src={Bingmart} alt="BingMart screenshot"
+            decoding="async"
+            loading="eager"
+          />
+        </div>
         <h3>BingMart</h3>
         <div class="case-spec">
           <span>Promotional landing site for an online student store highlighting featured products and student entrepreneurs.</span>
@@ -308,3 +335,22 @@
     </div>
   </div>
 </footer>
+
+<style>
+	.preview-frame {
+		min-height: 120px;
+		max-height: 260px;
+    	margin-bottom: 20px;
+		border-radius: 12px;
+		overflow: hidden;
+		background: linear-gradient(135deg, rgba(99, 102, 241, 0.24), #111827);
+		border: 1px solid rgba(255, 255, 255, 0.12);
+	}
+
+	.preview-frame img {
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+		display: block;
+	}
+</style>
