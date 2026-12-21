@@ -536,3 +536,45 @@ footer {
   nav.open { display: flex; }
   .mobile-toggle { display: block; }
 }
+
+/* Fix 1: Solid crisp white H1 (no transparent text-fill bug) */
+h1 {
+	color: #fafafa;
+	background: none;
+	-webkit-text-fill-color: #fafafa;
+}
+
+/* Fix 2: Readable body & muted contrast on dark surfaces */
+.hero p,
+.case-spec,
+.proof-item {
+	color: #d4d4d8;
+}
+
+/* Fix 3: Stronger button & tab contrast */
+.btn-primary {
+	background: #10b981;
+	color: #052e16;
+	border-color: #34d399;
+}
+
+.btn-ghost {
+	background: #18181b;
+	color: #fafafa;
+	border-color: rgba(250, 250, 250, 0.22);
+}
+
+.tab-btn {
+	color: #d4d4d8;
+}
+
+.tab-btn.active {
+	background: #10b981;
+	color: #052e16;
+}
+
+/* Fix 4: Clean card surfaces so they lift off #09090B */
+.card {
+	background: #121216;
+	border-color: rgba(255, 255, 255, 0.14);
+}
